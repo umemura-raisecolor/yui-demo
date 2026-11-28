@@ -236,7 +236,7 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
 /* ===== ファーストビュー（写真全面＋手書き風コピー） ===== */
 .hero3{position:relative;min-height:92svh;display:flex;align-items:flex-end;overflow:hidden;background:#dfe8dc}
 .hero3-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.hero3::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(16,36,28,.58) 0%,rgba(16,36,28,.18) 42%,rgba(16,36,28,0) 68%)}
+.hero3::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(16,36,28,.5) 0%,rgba(16,36,28,.14) 42%,rgba(16,36,28,0) 66%)}
 .hero3-inner{position:relative;z-index:2;width:100%;max-width:1080px;margin:0 auto;padding:120px 20px 64px}
 .hero3-copy{
   font-family:"Yomogi","Shippori Mincho",serif;color:#fff;
@@ -259,7 +259,7 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
 
 @media (max-width:760px){
   .hero3{min-height:88svh}
-  .hero3-bg{object-position:44% 25%}
+  .hero3-bg{object-position:60% 25%}
   .hero3-inner{padding:110px 20px 46px}
   .hero3-copy{font-size:29px;transform:rotate(-2deg)}
   .hero3-btn{display:block;text-align:center}
