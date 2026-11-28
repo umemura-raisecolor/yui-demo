@@ -286,3 +286,47 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
   .detail-panel dl{grid-template-columns:1fr}
   .detail-panel dt{margin-top:8px}
 }
+
+/* ===== デザイン展開フェーズ2：FVの世界観を全セクションへ（明るい緑×白×ゴールド、手書きアクセント） ===== */
+:root{
+  --accent:#33654c;
+  --accent-soft:#edf3ec;
+  --line:#dde5da;
+  --bg-soft:#f2f6f0;
+  --gold:#b28c4d;
+  --green-deep:#224636;
+}
+section h2,.cta-band h2{color:var(--green-deep)}
+.sec-head h2::after{
+  content:"";display:block;width:54px;height:1px;background:var(--gold);margin:20px auto 0;
+}
+.split{position:relative}
+.v-text{
+  position:absolute;top:2px;right:-4px;z-index:3;writing-mode:vertical-rl;
+  font-family:"Shippori Mincho",serif;font-size:13px;letter-spacing:.42em;color:var(--gold);
+}
+.v-text.v-left{right:auto;left:-4px}
+.step{border-top:2px solid var(--gold);box-shadow:0 6px 18px rgba(34,70,54,.05)}
+.counselor-sign{
+  font-family:"Yomogi",cursive;font-size:25px;color:var(--accent);
+  text-align:right;transform:rotate(-2deg);margin-top:6px;
+}
+.faq summary{color:var(--green-deep)}
+.cta-band{
+  position:relative;background:url("hands.jpg") center 42%/cover;color:#fff;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(rgba(18,40,30,.42),rgba(18,40,30,.58));
+}
+.cta-band h2{
+  position:relative;z-index:1;font-family:"Yomogi","Shippori Mincho",serif;font-weight:400;
+  color:#fff;font-size:clamp(25px,4.8vw,36px);letter-spacing:.05em;
+}
+.cta-band p{position:relative;z-index:1;color:#eef2e6}
+.cta-band .btn{position:relative;z-index:1}
+.cta-band .btn-main{background:#fff;color:var(--green-deep);border-color:#fff}
+.owner-band{box-shadow:0 6px 18px rgba(34,70,54,.05)}
+@media (max-width:760px){
+  .v-text{display:none}
+}
