@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>無料相談のご予約｜結婚相談所 結い</title>
+<meta name="description" content="無料相談のご予約フォームです。※デモサイトのため、入力内容は外部に送信されません。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="demo-banner">このサイトはデモンストレーション用です。入力内容はお使いのブラウザ内にのみ保存され、外部には送信されません。</div>
+
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="index.html">結婚相談所 結い<small>YOKOHAMA MARRIAGE SALON</small></a>
+<a class="header-cta" href="index.html">トップへ戻る</a>
+</div>
+</header>
+
+<section style="padding-top:56px">
+<div class="wrap">
+
+<div id="formArea">
+<div class="sec-head">
+<h2>無料相談のご予約</h2>
+<p>送信後すぐに、確認のメールが自動で届きます。<br>あわせて、事前アンケートへのご協力をお願いしています（相談を実りある時間にするためです）。</p>
+</div>
+
+<div class="form-card">
+<div class="form-steps">
+<span class="now">1 予約フォーム</span>
+<span>2 事前アンケート</span>
+<span>3 完了・自動返信</span>
+</div>
+
+<div class="error-box" id="errorBox"></div>
+
+<form id="reserveForm" novalidate>
+<p class="form-title">ご予約内容</p>
+
+<div class="field">
+<label for="fName">お名前<span class="req">必須</span></label>
+<input id="fName" type="text" placeholder="例：山田 花子" autocomplete="name">
+</div>
+<div class="field">
+<label for="fKana">フリガナ<span class="req">必須</span></label>
+<input id="fKana" type="text" placeholder="例：ヤマダ ハナコ">
+</div>
+<div class="field">
+<label for="fAge">ご年齢<span class="req">必須</span></label>
+<select id="fAge">
+<option value="">選択してください</option>
+<option>24歳以下</option><option>25〜29歳</option><option>30〜34歳</option>
+<option>35〜39歳</option><option>40〜44歳</option><option>45〜49歳</option><option>50歳以上</option>
+</select>
+</div>
+<div class="field">
+<label>性別<span class="req">必須</span></label>
+<div class="radio-row">
+<label><input type="radio" name="gender" value="女性">女性</label>
+<label><input type="radio" name="gender" value="男性">男性</label>
+</div>
+</div>
+<div class="field">
+<label for="fArea">お住まいの地域<span class="req">必須</span></label>
+<input id="fArea" type="text" placeholder="例：横浜市、川崎市、東京都内 など">
+</div>
+<div class="field">
+<label for="fEmail">メールアドレス<span class="req">必須</span></label>
+<input id="fEmail" type="email" placeholder="例：hanako@example.com" autocomplete="email">
+</div>
+<div class="field">
+<label for="fPhone">電話番号<span class="any">任意</span></label>
+<input id="fPhone" type="tel" placeholder="例：090-0000-0000" autocomplete="tel">
+</div>
+<div class="field">
+<label>ご相談の形式<span class="req">必須</span></label>
+<div class="radio-row">
+<label><input type="radio" name="format" value="対面（横浜サロン）">対面（横浜サロン）</label>
+<label><input type="radio" name="format" value="オンライン">オンライン</label>
+</div>
+</div>
+<div class="field">
+<label for="fDate">ご希望日<span class="req">必須</span></label>
+<input id="fDate" type="date">
+</div>
+<div class="field">
+<label for="fTime">ご希望の時間帯<span class="req">必須</span></label>
+<select id="fTime">
+<option value="">選択してください</option>
+<option>10:00〜11:00</option><option>11:30〜12:30</option><option>13:00〜14:00</option>
+<option>14:30〜15:30</option><option>16:00〜17:00</option><option>17:30〜18:30</option>
+</select>
+</div>
+<div class="field">
+<label for="fMessage">ご相談内容・ご質問<span class="any">任意</span></label>
+<textarea id="fMessage" placeholder="気になること、不安なことなど、どんなことでもお書きください"></textarea>
+</div>
+
+<p class="form-title">事前アンケート</p>
+<p style="font-size:14px;color:var(--ink-soft);margin-bottom:20px">当日の相談をより良い時間にするために、差し支えのない範囲でお答えください。分からない項目は、そのままで構いません。</p>
+
+<div class="field">
+<label for="qStatus">現在の婚活の状況</label>
+<select id="qStatus">
+<option value="">選択してください</option>
+<option>これから婚活を始める</option>
+<option>アプリやパーティーで活動中</option>
+<option>他の相談所で活動中</option>
+<option>以前活動していて、再開を考えている</option>
+</select>
+</div>
+<div class="field">
+<label for="qTiming">ご結婚の希望時期</label>
+<select id="qTiming">
+<option value="">選択してください</option>
+<option>半年以内を希望</option>
+<option>1年以内を希望</option>
+<option>2年以内を希望</option>
+<option>良いご縁があれば、時期にはこだわらない</option>
+</select>
+</div>
+<div class="field">
+<label for="qPartner">お相手に望むこと<span class="any">任意</span></label>
+<textarea id="qPartner" placeholder="例：価値観が合う方、穏やかな方、神奈川県内にお住まいの方 など"></textarea>
+</div>
+<div class="field">
+<label for="qWorry">婚活への不安や悩み<span class="any">任意</span></label>
+<textarea id="qWorry" placeholder="例：自分に自信が持てない、出会いの場に行くのが不安 など"></textarea>
+</div>
+<div class="field">
+<label for="qSource">当相談所を知ったきっかけ</label>
+<select id="qSource">
+<option value="">選択してください</option>
+<option>インターネット検索</option>
+<option>加盟連盟のサイト</option>
+<option>ご紹介</option>
+<option>SNS</option>
+<option>その他</option>
+</select>
+</div>
+
+<p class="note" style="margin-bottom:20px">※このデモでは、入力内容はお使いのブラウザ内にのみ保存され、外部サーバーへは送信されません。実際のサービスでは、お客様の個人情報は相談所が管理する仕組みの中で安全に取り扱われます。</p>
+
+<button type="submit" class="submit-btn">この内容で予約する</button>
+</form>
+</div>
+</div>
+
+<div id="doneArea" style="display:none">
+<div class="done-card">
+<div class="form-steps">
+<span>1 予約フォーム</span>
+<span>2 事前アンケート</span>
+<span class="now">3 完了・自動返信</span>
+</div>
+<h2>ご予約を承りました</h2>
+<p class="done-lead">ありがとうございます。ご予約内容の確認メールを、自動でお送りしました。<br>（このデモでは、実際に届くメールの内容をそのまま下に表示しています）</p>
+
+<dl class="summary-box" id="summaryBox"></dl>
+
+<p class="form-title">自動返信メール（実際に届く内容）</p>
+<div class="mail-preview" id="mailPreview"></div>
+
+<div class="auto-note">
+<h3>このあと自動で行われること</h3>
+<p>ご予約は相談所のカレンダーに自動で登録され、相談者管理台帳にも反映されます。相談の前日には、リマインドのメールが自動で届きます。当日はどうぞお気をつけてお越しください。</p>
+<p style="margin-top:10px"><a href="owner.html">経営者側の管理画面で、この予約がどう見えるか確認する</a></p>
+</div>
+
+<p style="text-align:center;margin-top:30px"><a class="btn btn-sub" href="index.html">トップページへ戻る</a></p>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<p class="fname">結婚相談所 結い（ゆい）</p>
+<p>このサイトはデモンストレーション用です。登場する結婚相談所・人物・料金・連絡先はすべて架空のサンプルです。</p>
+</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

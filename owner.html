@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>経営者向け管理画面デモ｜結婚相談所 結い</title>
+<meta name="description" content="結婚相談所の経営者向け管理画面のデモです。表示される相談者はすべて架空のサンプルデータです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="demo-banner">経営者向け管理画面のデモです。表示される予約・相談者はすべて架空のサンプルデータです（実際に予約フォームから送信した内容は「デモ予約」として反映されます）。</div>
+
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="index.html">結婚相談所 結い<small>OWNER DEMO</small></a>
+<a class="header-cta" href="index.html">婚活者向けページを見る</a>
+</div>
+</header>
+
+<section style="padding-top:52px">
+<div class="wrap">
+<div class="admin-head">
+<div>
+<h2>相談者管理</h2>
+<p style="color:var(--ink-soft);font-size:14px">予約が入ると、この画面とカレンダーに自動で反映されます。対応状況はここで変更できます。</p>
+</div>
+<span style="display:flex;gap:8px;flex-wrap:wrap">
+<a class="btn btn-sub" href="reserve.html">予約フォームを体験する</a>
+<button class="btn btn-sub" id="clearDemo" type="button" style="cursor:pointer;font-family:inherit">デモ予約を消去する</button>
+</span>
+</div>
+
+<div class="stat-grid">
+<div class="stat"><div class="v" id="statNew">0</div><div class="k">新規予約（未対応）</div></div>
+<div class="stat"><div class="v" id="statDoing">0</div><div class="k">対応中</div></div>
+<div class="stat"><div class="v" id="statDone">0</div><div class="k">相談済み</div></div>
+<div class="stat"><div class="v" id="statJoin">0</div><div class="k">ご入会</div></div>
+</div>
+
+<div class="table-scroll">
+<table class="admin-table">
+<thead>
+<tr>
+<th>相談日時</th><th>お名前</th><th>年齢・性別</th><th>形式</th><th>対応状況</th><th>詳細</th>
+</tr>
+</thead>
+<tbody id="bookingRows"></tbody>
+</table>
+</div>
+
+<div class="detail-panel" id="detailPanel"></div>
+
+<div class="auto-note" style="margin-top:34px">
+<h3>実際のサービスでは</h3>
+<p>この管理画面の内容は、Googleスプレッドシートの相談者台帳とGoogleカレンダーに自動で反映されます。予約の受付メール・前日のリマインドメールも自動送信されるため、経営者さまの作業は「相談に集中すること」だけになります。台帳やカレンダーは相談所さまご自身のGoogleアカウント内に構築され、個人情報は相談所さまのもとで管理されます。</p>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<p class="fname">結婚相談所 結い（ゆい）― 経営者向けデモ</p>
+<p>このサイトはデモンストレーション用です。表示されるデータはすべて架空のサンプルであり、実在の個人情報は含まれていません。</p>
+</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

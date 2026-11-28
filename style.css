@@ -1,0 +1,236 @@
+/* 結婚相談所デモサイト 共通スタイル
+   方針：白基調・自然光の写真・上品な明朝体・余白多め。スマホ優先。 */
+:root{
+  --ink:#3c3733;
+  --ink-soft:#6f675f;
+  --accent:#a5814f;
+  --accent-soft:#f5efe6;
+  --line:#e7e0d5;
+  --bg:#ffffff;
+  --bg-soft:#faf7f2;
+  --ok:#5b7d5a;
+  --warn:#b3543f;
+  --radius:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.9;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.serif{
+  font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  font-weight:500;
+  letter-spacing:.04em;
+}
+img{display:block;max-width:100%}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* デモバナー */
+.demo-banner{
+  background:#4a443e;color:#fff;text-align:center;
+  font-size:12.5px;padding:8px 16px;letter-spacing:.03em;
+}
+/* ヘッダー */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.logo{font-family:"Shippori Mincho",serif;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:.08em}
+.logo small{display:block;font-size:11px;color:var(--ink-soft);letter-spacing:.22em;font-family:"Noto Sans JP",sans-serif}
+.header-cta{
+  background:var(--accent);color:#fff;text-decoration:none;
+  padding:9px 18px;border-radius:999px;font-size:14px;white-space:nowrap;flex:none;
+}
+
+/* ファーストビュー */
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img.bg{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  animation:heroGrow 2.4s ease-out both;
+}
+@keyframes heroGrow{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(255,255,255,.96) 0%,rgba(255,255,255,.55) 34%,rgba(255,255,255,0) 62%);
+}
+.hero-inner{position:relative;z-index:2;width:100%;padding:0 20px 44px;max-width:1080px;margin:0 auto}
+.hero h1{font-size:clamp(27px,6vw,44px);line-height:1.5;color:var(--ink)}
+.hero p{margin-top:14px;color:var(--ink-soft);font-size:clamp(14px,2.6vw,16.5px)}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{
+  display:inline-block;text-decoration:none;border-radius:999px;
+  padding:13px 26px;font-size:15px;border:1px solid var(--accent);
+  transition:opacity .2s;
+}
+.btn:hover{opacity:.85}
+.btn-main{background:var(--accent);color:#fff}
+.btn-sub{background:rgba(255,255,255,.9);color:var(--ink);border-color:var(--line)}
+
+/* 経営者向け上部案内（コンパクト） */
+.owner-top{background:var(--bg-soft);border-bottom:1px solid var(--line);padding:20px 0}
+.owner-top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.owner-top p{font-size:13.5px;color:var(--ink-soft);line-height:1.75}
+.owner-top p strong{color:var(--ink);font-family:"Shippori Mincho",serif;font-size:14.5px;letter-spacing:.04em}
+.owner-top-links{display:flex;gap:8px;flex-wrap:wrap}
+.owner-top-links a{
+  font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--accent);
+  border-radius:999px;padding:7px 15px;background:#fff;white-space:nowrap;
+}
+.owner-top-links a:hover{background:var(--accent-soft)}
+
+/* セクション */
+section{padding:84px 0}
+section.soft{background:var(--bg-soft)}
+.sec-head{text-align:center;margin-bottom:44px}
+.sec-head h2{font-size:clamp(23px,4.6vw,32px);line-height:1.6}
+.sec-head p{color:var(--ink-soft);margin-top:12px;font-size:15px}
+.fade{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+.fade.on{opacity:1;transform:none}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{border-radius:var(--radius);width:100%;height:100%;object-fit:cover}
+.split h2{font-size:clamp(22px,4.2vw,30px);line-height:1.65;margin-bottom:18px}
+.split p{color:var(--ink-soft);margin-bottom:14px}
+
+.worries{max-width:760px;margin:0 auto}
+.worries li{
+  list-style:none;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 22px;margin-bottom:14px;font-size:15.5px;
+}
+.worries li::before{content:"― ";color:var(--accent)}
+
+/* 流れ */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px}
+.step .num{
+  font-family:"Shippori Mincho",serif;font-size:30px;color:var(--accent);
+  display:block;margin-bottom:10px;
+}
+.step h3{font-size:18px;margin-bottom:10px}
+.step p{font-size:14.5px;color:var(--ink-soft)}
+
+/* カウンセラー */
+.counselor{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:44px;align-items:center;max-width:920px;margin:0 auto}
+.counselor img{border-radius:var(--radius);width:100%;object-fit:cover}
+.counselor h3{font-size:22px;margin-bottom:6px}
+.counselor .role{color:var(--accent);font-size:13.5px;letter-spacing:.12em;margin-bottom:16px}
+.counselor p{color:var(--ink-soft);margin-bottom:12px;font-size:15.5px}
+
+/* 料金 */
+.price-table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
+.price-table th,.price-table td{border:1px solid var(--line);padding:14px 16px;text-align:left}
+.price-table th{background:var(--accent-soft);font-weight:500;width:38%}
+.note{font-size:13px;color:var(--ink-soft);margin-top:12px}
+
+/* FAQ */
+.faq{max-width:800px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line);padding:18px 4px}
+.faq summary{cursor:pointer;font-size:16px;font-family:"Shippori Mincho",serif;letter-spacing:.03em}
+.faq p{color:var(--ink-soft);font-size:15px;margin-top:10px}
+
+/* CTA */
+.cta-band{background:var(--accent-soft);text-align:center;padding:72px 20px}
+.cta-band h2{font-size:clamp(22px,4.4vw,30px);line-height:1.6;margin-bottom:14px}
+.cta-band p{color:var(--ink-soft);margin-bottom:26px}
+
+/* 経営者向け */
+.owner-band{border:1px dashed var(--accent);border-radius:var(--radius);padding:28px;margin:0 auto;max-width:820px;background:#fff}
+.owner-band h3{font-size:19px;margin-bottom:10px}
+.owner-band p{color:var(--ink-soft);font-size:14.5px;margin-bottom:16px}
+
+/* フッター */
+footer{border-top:1px solid var(--line);padding:44px 0 60px;background:#fff}
+footer .wrap{font-size:13.5px;color:var(--ink-soft)}
+footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink);margin-bottom:8px}
+
+/* フォーム */
+.form-card{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px 30px}
+.form-steps{display:flex;gap:8px;justify-content:center;margin-bottom:34px;flex-wrap:wrap}
+.form-steps span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--ink-soft)}
+.form-steps span.now{background:var(--accent);border-color:var(--accent);color:#fff}
+.field{margin-bottom:22px}
+.field label{display:block;font-size:14.5px;margin-bottom:8px}
+.field label .req{color:var(--warn);font-size:12px;margin-left:6px}
+.field label .any{color:var(--ink-soft);font-size:12px;margin-left:6px}
+.field input,.field select,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:8px;padding:12px 14px;
+  font-size:16px;font-family:inherit;background:#fff;color:var(--ink);
+}
+.field textarea{min-height:110px;resize:vertical}
+.radio-row{display:flex;gap:10px;flex-wrap:wrap}
+.radio-row label{
+  border:1px solid var(--line);border-radius:999px;padding:9px 18px;cursor:pointer;font-size:14.5px;margin:0;
+}
+.radio-row input{accent-color:var(--accent);width:auto;margin-right:6px}
+.form-title{
+  font-family:"Shippori Mincho",serif;font-size:20px;margin:36px 0 18px;
+  padding-bottom:10px;border-bottom:1px solid var(--line);
+}
+.form-title:first-child{margin-top:0}
+.submit-btn{
+  width:100%;background:var(--accent);color:#fff;border:none;border-radius:999px;
+  padding:16px;font-size:16.5px;cursor:pointer;font-family:inherit;letter-spacing:.06em;
+}
+.submit-btn:hover{opacity:.88}
+.error-box{background:#fdf1ee;border:1px solid #e5c4ba;color:var(--warn);border-radius:8px;padding:14px 18px;font-size:14px;margin-bottom:20px;display:none}
+
+/* 完了画面・メールプレビュー */
+.done-card{max-width:760px;margin:0 auto}
+.done-card h2{font-size:24px;text-align:center;margin-bottom:14px}
+.done-lead{text-align:center;color:var(--ink-soft);margin-bottom:30px}
+.mail-preview{
+  border:1px solid var(--line);border-radius:var(--radius);background:#fff;
+  padding:26px 28px;font-size:14.5px;white-space:pre-wrap;line-height:1.85;
+}
+.mail-preview .subj{font-weight:700;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px;white-space:normal}
+.summary-box{background:var(--bg-soft);border-radius:var(--radius);padding:22px 26px;font-size:15px;margin-bottom:26px}
+.summary-box div{display:flex;gap:14px;padding:5px 0}
+.summary-box dt{width:110px;color:var(--ink-soft);flex:none}
+.auto-note{
+  border:1px solid var(--line);border-left:4px solid var(--accent);
+  background:#fff;border-radius:6px;padding:18px 22px;font-size:14.5px;margin-top:26px;
+}
+.auto-note h3{font-size:16px;margin-bottom:8px}
+
+/* 管理画面 */
+.admin-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.admin-head h2{font-size:24px}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:30px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.stat .v{font-family:"Shippori Mincho",serif;font-size:30px;color:var(--accent)}
+.stat .k{font-size:13px;color:var(--ink-soft)}
+.admin-table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+.admin-table th,.admin-table td{border:1px solid var(--line);padding:11px 12px;text-align:left;vertical-align:top}
+.admin-table th{background:var(--accent-soft);font-weight:500;white-space:nowrap}
+.admin-table select{font-size:13.5px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;font-family:inherit}
+.badge{display:inline-block;font-size:11.5px;border-radius:999px;padding:2px 10px;background:var(--accent-soft);color:var(--accent)}
+.detail-panel{
+  border:1px solid var(--line);border-radius:var(--radius);background:#fff;
+  padding:26px 28px;margin-top:22px;display:none;
+}
+.detail-panel h3{font-size:18px;margin-bottom:14px}
+.detail-panel dl{display:grid;grid-template-columns:150px 1fr;gap:8px 16px;font-size:14.5px}
+.detail-panel dt{color:var(--ink-soft)}
+.link-btn{background:none;border:none;color:var(--accent);cursor:pointer;font-size:13.5px;text-decoration:underline;font-family:inherit}
+.table-scroll{overflow-x:auto}
+
+@media (max-width:760px){
+  section{padding:60px 0}
+  .split,.counselor{grid-template-columns:1fr;gap:26px}
+  .steps{grid-template-columns:1fr}
+  .stat-grid{grid-template-columns:repeat(2,1fr)}
+  .hero{min-height:86svh}
+  .hero img.bg{object-position:32% 50%}
+  .header-cta{padding:8px 13px;font-size:13px}
+  .logo{font-size:17px}
+  .form-card{padding:28px 20px}
+  .detail-panel dl{grid-template-columns:1fr}
+  .detail-panel dt{margin-top:8px}
+}
