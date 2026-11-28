@@ -236,7 +236,7 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
 /* ===== ファーストビュー（写真全面＋手書き風コピー） ===== */
 .hero3{position:relative;min-height:92svh;display:flex;align-items:flex-end;overflow:hidden;background:#dfe8dc}
 .hero3-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.hero3::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(16,36,28,.5) 0%,rgba(16,36,28,.14) 42%,rgba(16,36,28,0) 66%)}
+.hero3::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(38,56,55,.5) 0%,rgba(38,56,55,.14) 42%,rgba(38,56,55,0) 66%)}
 .hero3-inner{position:relative;z-index:2;width:100%;max-width:1080px;margin:0 auto;padding:120px 20px 64px}
 .hero3-copy{
   font-family:"Yomogi","Shippori Mincho",serif;color:#fff;
@@ -246,16 +246,16 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
 }
 .hero3-sub{margin-top:30px;color:#f4f1e4;font-size:clamp(14px,1.8vw,16.5px);line-height:2;text-shadow:0 1px 8px rgba(10,30,22,.5)}
 .hero3-btn{
-  display:inline-block;margin-top:30px;background:#1d4234;color:#fff;text-decoration:none;
+  display:inline-block;margin-top:30px;background:#435c5b;color:#fff;text-decoration:none;
   font-size:16px;letter-spacing:.08em;padding:16px 38px;border-radius:999px;
   border:1px solid rgba(255,255,255,.55);box-shadow:0 10px 26px rgba(10,30,22,.35);transition:opacity .2s;
 }
 .hero3-btn:hover{opacity:.88}
 /* ヘッダーとデモバナーも世界観に合わせる */
-.demo-banner{background:#12291f}
+.demo-banner{background:#2f4443}
 .site-header{background:rgba(250,246,235,.96)}
-.logo{color:#1d4234}
-.header-cta{background:#1d4234}
+.logo{color:#435c5b}
+.header-cta{background:#435c5b}
 
 @media (max-width:760px){
   .hero3{min-height:88svh}
@@ -289,12 +289,12 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
 
 /* ===== デザイン展開フェーズ2：FVの世界観を全セクションへ（明るい緑×白×ゴールド、手書きアクセント） ===== */
 :root{
-  --accent:#33654c;
-  --accent-soft:#edf3ec;
-  --line:#dde5da;
-  --bg-soft:#f2f6f0;
+  --accent:#5c7372;
+  --accent-soft:#e5ecec;
+  --line:#d8e0de;
+  --bg-soft:#eef3f2;
   --gold:#b28c4d;
-  --green-deep:#224636;
+  --green-deep:#435c5b;
 }
 section h2,.cta-band h2{color:var(--green-deep)}
 .sec-head h2::after{
@@ -306,7 +306,7 @@ section h2,.cta-band h2{color:var(--green-deep)}
   font-family:"Shippori Mincho",serif;font-size:13px;letter-spacing:.42em;color:var(--gold);
 }
 .v-text.v-left{right:auto;left:-4px}
-.step{border-top:2px solid var(--gold);box-shadow:0 6px 18px rgba(34,70,54,.05)}
+.step{border-top:2px solid var(--gold);box-shadow:0 6px 18px rgba(67,92,91,.05)}
 .counselor-sign{
   font-family:"Yomogi",cursive;font-size:25px;color:var(--accent);
   text-align:right;transform:rotate(-2deg);margin-top:6px;
@@ -317,7 +317,7 @@ section h2,.cta-band h2{color:var(--green-deep)}
 }
 .cta-band::before{
   content:"";position:absolute;inset:0;
-  background:linear-gradient(rgba(18,40,30,.42),rgba(18,40,30,.58));
+  background:linear-gradient(rgba(38,56,55,.42),rgba(38,56,55,.58));
 }
 .cta-band h2{
   position:relative;z-index:1;font-family:"Yomogi","Shippori Mincho",serif;font-weight:400;
@@ -326,7 +326,35 @@ section h2,.cta-band h2{color:var(--green-deep)}
 .cta-band p{position:relative;z-index:1;color:#eef2e6}
 .cta-band .btn{position:relative;z-index:1}
 .cta-band .btn-main{background:#fff;color:var(--green-deep);border-color:#fff}
-.owner-band{box-shadow:0 6px 18px rgba(34,70,54,.05)}
+.owner-band{box-shadow:0 6px 18px rgba(67,92,91,.05)}
 @media (max-width:760px){
   .v-text{display:none}
+}
+
+/* ===== フェーズ3：セージグリーン基調＋ショーケース型セクション ===== */
+.owner-top{background:#87a9a8;border-bottom:none}
+.owner-top p{color:#f2f7f6}
+.owner-top p strong{color:#fff}
+.owner-top-links a{color:#fff;border-color:rgba(255,255,255,.85);background:transparent}
+.owner-top-links a:hover{background:rgba(255,255,255,.16)}
+.showcase{display:grid;grid-template-columns:1.18fr 1fr;align-items:start}
+.showcase-photos{display:grid;gap:14px}
+.showcase-main{aspect-ratio:4/2.9}
+.showcase-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.showcase-row .img-ph{aspect-ratio:4/2.6;min-height:0}
+.showcase-panel{
+  position:relative;background:#fff;padding:46px 42px;margin:64px 0 22px -64px;
+  box-shadow:0 14px 34px rgba(67,92,91,.10);
+}
+.showcase-panel::before{
+  content:"";position:absolute;right:-13px;bottom:-13px;width:100%;height:100%;
+  border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);
+  z-index:0;pointer-events:none;
+}
+.showcase-panel>*{position:relative;z-index:1}
+.showcase-panel h2{font-size:clamp(22px,4.2vw,30px);line-height:1.65;margin-bottom:18px}
+.showcase-panel p{color:var(--ink-soft);margin-bottom:14px}
+@media (max-width:760px){
+  .showcase{grid-template-columns:1fr}
+  .showcase-panel{margin:22px 0 8px;padding:32px 24px}
 }
