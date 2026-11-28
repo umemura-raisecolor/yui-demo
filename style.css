@@ -233,66 +233,36 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
 /* 流れ（4ステップ版） */
 .steps.four{grid-template-columns:repeat(4,1fr)}
 
-/* ===== デザイン刷新フェーズ1：ファーストビュー（深緑×アイボリー×ゴールド） ===== */
-.hero2{
-  position:relative;overflow:hidden;color:#f5efdd;
-  background:
-    radial-gradient(1100px 520px at 12% -10%, #2c5a49 0%, rgba(44,90,73,0) 60%),
-    linear-gradient(160deg,#26503f 0%,#1d4234 55%,#173327 100%);
+/* ===== ファーストビュー（写真全面＋手書き風コピー） ===== */
+.hero3{position:relative;min-height:92svh;display:flex;align-items:flex-end;overflow:hidden;background:#dfe8dc}
+.hero3-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero3::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(16,36,28,.58) 0%,rgba(16,36,28,.18) 42%,rgba(16,36,28,0) 68%)}
+.hero3-inner{position:relative;z-index:2;width:100%;max-width:1080px;margin:0 auto;padding:120px 20px 64px}
+.hero3-copy{
+  font-family:"Yomogi","Shippori Mincho",serif;color:#fff;
+  font-size:clamp(36px,5.6vw,62px);line-height:1.55;letter-spacing:.04em;font-weight:400;
+  transform:rotate(-2.5deg);transform-origin:left bottom;
+  text-shadow:0 2px 18px rgba(10,30,22,.45),0 1px 3px rgba(10,30,22,.35);
 }
-.hero2-ring{position:absolute;width:640px;height:640px;right:-190px;top:-150px;opacity:.5;pointer-events:none}
-.hero2-vertical{
-  position:absolute;right:30px;top:50%;transform:translateY(-50%);
-  writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;
-  font-size:14px;letter-spacing:.55em;color:#d9c48d;white-space:nowrap;
+.hero3-sub{margin-top:30px;color:#f4f1e4;font-size:clamp(14px,1.8vw,16.5px);line-height:2;text-shadow:0 1px 8px rgba(10,30,22,.5)}
+.hero3-btn{
+  display:inline-block;margin-top:30px;background:#1d4234;color:#fff;text-decoration:none;
+  font-size:16px;letter-spacing:.08em;padding:16px 38px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.55);box-shadow:0 10px 26px rgba(10,30,22,.35);transition:opacity .2s;
 }
-.hero2-vertical::after{content:"";display:block;width:1px;height:74px;background:#c8ab6d;margin:16px auto 0}
-.hero2-inner{
-  position:relative;z-index:2;max-width:1080px;margin:0 auto;
-  padding:84px 76px 120px 20px;display:grid;grid-template-columns:1.12fr .88fr;
-  gap:44px;align-items:center;
-}
-.hero2 h1 .h1-line{display:block;white-space:nowrap}
-.hero2-name{
-  font-family:"Shippori Mincho",serif;font-size:15px;letter-spacing:.34em;color:#e6d3a3;
-  display:flex;align-items:center;gap:16px;margin-bottom:30px;
-}
-.hero2-name::before{content:"";width:46px;height:1px;background:#c8ab6d;flex:none}
-.hero2 h1{font-size:clamp(30px,4.2vw,44px);line-height:1.62;letter-spacing:.05em;color:#faf5e6;font-weight:600}
-.hero2-sub{margin-top:26px;font-size:clamp(14.5px,2vw,16.5px);line-height:2.05;color:#e9e1cb}
-.hero2-btn{
-  display:inline-block;margin-top:38px;background:linear-gradient(180deg,#c39d54,#ab843f);
-  color:#fff;text-decoration:none;font-size:16px;letter-spacing:.08em;
-  padding:16px 38px;border-radius:999px;border:1px solid #d9c48d;
-  box-shadow:0 10px 26px rgba(0,0,0,.28);transition:opacity .2s;
-}
-.hero2-btn:hover{opacity:.88}
-.hero2-photo{position:relative;justify-self:center}
-.hero2-photo::before{
-  content:"";position:absolute;inset:0;transform:translate(16px,16px);
-  border:1px solid #c8ab6d;border-radius:999px 999px 14px 14px;
-}
-.hero2-arch{
-  position:relative;width:min(400px,34vw);aspect-ratio:3/3.9;overflow:hidden;
-  border-radius:999px 999px 14px 14px;
-}
-.hero2-arch img{width:100%;height:100%;object-fit:cover;object-position:50% 32%}
-.hero2-wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:56px;display:block}
-/* ヘッダーとデモバナーも新世界観に合わせる */
+.hero3-btn:hover{opacity:.88}
+/* ヘッダーとデモバナーも世界観に合わせる */
 .demo-banner{background:#12291f}
 .site-header{background:rgba(250,246,235,.96)}
 .logo{color:#1d4234}
 .header-cta{background:#1d4234}
 
 @media (max-width:760px){
-  .hero2-inner{grid-template-columns:1fr;padding:56px 20px 108px;gap:40px}
-  .hero2-vertical{right:14px;top:22px;transform:none;font-size:11px;letter-spacing:.42em}
-  .hero2-vertical::after{height:44px}
-  .hero2 h1{font-size:28px}
-  .hero2-btn{display:block;text-align:center;margin-top:32px}
-  .hero2-photo{justify-self:center}
-  .hero2-arch{width:min(300px,76vw)}
-  .hero2-ring{width:430px;height:430px;right:-180px;top:-130px}
+  .hero3{min-height:88svh}
+  .hero3-bg{object-position:44% 25%}
+  .hero3-inner{padding:110px 20px 46px}
+  .hero3-copy{font-size:29px;transform:rotate(-2deg)}
+  .hero3-btn{display:block;text-align:center}
 }
 
 /* 写真プレースホルダー（画像仕様一覧の番号を表示） */
