@@ -296,6 +296,7 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
   --green-deep:#435c5b;
 }
 section h2,.cta-band h2{color:var(--green-deep)}
+h2.one-line{font-size:clamp(19px,2.5vw,29px);letter-spacing:.02em;white-space:nowrap}
 .split{position:relative}
 .v-text{
   position:absolute;top:2px;right:-4px;z-index:3;writing-mode:vertical-rl;
