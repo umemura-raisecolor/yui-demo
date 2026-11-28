@@ -339,7 +339,7 @@ section h2,.cta-band h2{color:var(--green-deep)}
 .owner-top-links a:hover{background:rgba(255,255,255,.16)}
 .showcase{display:grid;grid-template-columns:1.18fr 1fr;align-items:start}
 .showcase-photos{display:grid;gap:14px}
-.showcase-main{aspect-ratio:4/2.9}
+.showcase-main{aspect-ratio:4/2.9;width:100%;object-fit:cover;border-radius:10px;display:block}
 .showcase-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .showcase-row .img-ph{aspect-ratio:4/2.6;min-height:0}
 .showcase-panel{
