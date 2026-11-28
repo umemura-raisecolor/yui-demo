@@ -87,7 +87,21 @@ a{color:var(--accent)}
 
 /* セクション */
 section{padding:118px 0;position:relative}
-section.soft{background:var(--bg-soft)}
+section.soft{background:var(--bg-soft);padding:142px 0}
+.reason-rows{max-width:880px;margin:0 auto}
+.reason-row{display:grid;grid-template-columns:170px 1fr;gap:40px;align-items:center;padding:48px 0;border-top:1px solid var(--line)}
+.reason-row:last-child{border-bottom:1px solid var(--line)}
+.reason-big{font-family:"Shippori Mincho",serif;font-size:92px;line-height:1;color:#c7d6d3;text-align:center}
+.reason-row h3{font-size:21px;margin-bottom:12px;color:var(--green-deep)}
+.reason-row p{color:var(--ink-soft)}
+.reason-row.flip{grid-template-columns:1fr 170px}
+.reason-row.flip .reason-big{order:2}
+.flow-list{max-width:820px;margin:0 auto;position:relative}
+.flow-list::before{content:"";position:absolute;left:34px;top:30px;bottom:30px;width:1px;background:var(--line-strong)}
+.flow-item{display:grid;grid-template-columns:70px 1fr;gap:30px;padding:32px 0;position:relative;align-items:start}
+.flow-num{width:70px;height:70px;border-radius:50%;background:#fff;border:1px solid var(--sage);color:var(--green-deep);font-family:"Shippori Mincho",serif;font-size:24px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.flow-item h3{font-size:20px;margin:20px 0 10px;color:var(--green-deep)}
+.flow-item p{color:var(--ink-soft);max-width:640px}
 section.soft::before,section.soft::after,.cta-band::after{
   content:"";position:absolute;left:0;right:0;height:54px;z-index:1;pointer-events:none;
   background-repeat:no-repeat;background-size:100% 100%;
@@ -286,7 +300,15 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
 
 @media (max-width:760px){
   section{padding:88px 0}
+  section.soft{padding:104px 0}
   section.soft::before,section.soft::after,.cta-band::after{height:34px}
+  .reason-row,.reason-row.flip{grid-template-columns:64px 1fr;gap:18px;padding:34px 0}
+  .reason-row.flip .reason-big{order:0}
+  .reason-big{font-size:52px;text-align:left}
+  .flow-item{grid-template-columns:54px 1fr;gap:18px;padding:24px 0}
+  .flow-num{width:54px;height:54px;font-size:19px}
+  .flow-list::before{left:26px}
+  .flow-item h3{margin-top:12px}
   .split,.counselor{grid-template-columns:1fr;gap:26px}
   .steps,.steps.four{grid-template-columns:1fr}
   .stat-grid{grid-template-columns:repeat(2,1fr)}
