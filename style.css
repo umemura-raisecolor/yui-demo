@@ -344,6 +344,21 @@ h2.one-line{font-size:clamp(19px,2.5vw,29px);letter-spacing:.02em;white-space:no
   text-align:right;transform:rotate(-2deg);margin-top:6px;
 }
 .faq summary{color:var(--green-deep)}
+.qa-head{border:1px solid var(--gold);padding:28px 20px;text-align:center;max-width:820px;margin:0 auto 56px;background:#fff}
+.qa-title{display:block;font-family:"Shippori Mincho",serif;font-size:30px;letter-spacing:.28em;color:var(--green-deep)}
+.qa-sub{display:block;margin-top:10px;font-size:14px;letter-spacing:.18em;color:var(--gold)}
+.qa-list{max-width:820px;margin:0 auto}
+.qa-item{padding:32px 4px;border-bottom:1px solid var(--line-strong)}
+.qa-item:first-child{padding-top:4px}
+.qa-q{font-family:"Shippori Mincho",serif;font-size:19px;color:var(--green-deep);display:flex;gap:14px;line-height:1.6}
+.qa-q span,.qa-a span{font-family:"Shippori Mincho",serif;color:var(--gold);font-size:22px;line-height:1.35;flex:none}
+.qa-a{display:flex;gap:14px;margin-top:14px;color:var(--ink-soft);font-size:15px}
+.voice-cards{display:grid;gap:22px;max-width:820px;margin:0 auto}
+.voice-card{background:var(--bg-soft);border-radius:14px;padding:28px 30px}
+.voice-meta{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.voice-name{font-weight:700;color:var(--green-deep)}
+.voice-attr{color:var(--gold);font-size:13.5px}
+.voice-card p{color:var(--ink-soft)}
 .cta-band{
   position:relative;background:url("cta.jpg") center 50%/cover;color:#fff;overflow:hidden;
 }
