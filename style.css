@@ -86,8 +86,20 @@ a{color:var(--accent)}
 .owner-top-links a:hover{background:var(--accent-soft)}
 
 /* セクション */
-section{padding:84px 0}
+section{padding:118px 0;position:relative}
 section.soft{background:var(--bg-soft)}
+section.soft::before,section.soft::after,.cta-band::after{
+  content:"";position:absolute;left:0;right:0;height:54px;z-index:1;pointer-events:none;
+  background-repeat:no-repeat;background-size:100% 100%;
+}
+section.soft::before,.cta-band::after{
+  top:-1px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0,0 L1440,0 L1440,16 C1180,56 940,10 700,32 C470,53 230,58 0,28 Z' fill='%23ffffff'/%3E%3C/svg%3E");
+}
+section.soft::after{
+  bottom:-1px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0,60 L1440,60 L1440,44 C1180,4 940,50 700,28 C470,7 230,2 0,32 Z' fill='%23ffffff'/%3E%3C/svg%3E");
+}
 .sec-head{text-align:center;margin-bottom:44px}
 .sec-head h2{font-size:clamp(23px,4.6vw,32px);line-height:1.6}
 .sec-head p{color:var(--ink-soft);margin-top:12px;font-size:15px}
@@ -273,7 +285,8 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
 }
 
 @media (max-width:760px){
-  section{padding:60px 0}
+  section{padding:88px 0}
+  section.soft::before,section.soft::after,.cta-band::after{height:34px}
   .split,.counselor{grid-template-columns:1fr;gap:26px}
   .steps,.steps.four{grid-template-columns:1fr}
   .stat-grid{grid-template-columns:repeat(2,1fr)}
