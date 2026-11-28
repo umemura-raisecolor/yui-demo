@@ -221,10 +221,30 @@ footer .fname{font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink
 .link-btn{background:none;border:none;color:var(--accent);cursor:pointer;font-size:13.5px;text-decoration:underline;font-family:inherit}
 .table-scroll{overflow-x:auto}
 
+/* サポート内容などの箇条書き */
+.points{list-style:none;margin-top:6px}
+.points li{
+  padding:13px 0 13px 20px;border-bottom:1px solid var(--line);
+  color:var(--ink-soft);font-size:15.5px;position:relative;
+}
+.points li::before{content:"";position:absolute;left:0;top:24px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.points li strong{color:var(--ink);font-weight:500}
+
+/* 流れ（4ステップ版） */
+.steps.four{grid-template-columns:repeat(4,1fr)}
+
+/* 写真プレースホルダー（画像仕様一覧の番号を表示） */
+.img-ph{
+  border:1.5px dashed var(--accent);border-radius:var(--radius);
+  background:var(--accent-soft);display:flex;align-items:center;justify-content:center;
+  text-align:center;color:var(--accent);font-size:13.5px;line-height:1.7;
+  min-height:220px;padding:16px;
+}
+
 @media (max-width:760px){
   section{padding:60px 0}
   .split,.counselor{grid-template-columns:1fr;gap:26px}
-  .steps{grid-template-columns:1fr}
+  .steps,.steps.four{grid-template-columns:1fr}
   .stat-grid{grid-template-columns:repeat(2,1fr)}
   .hero{min-height:86svh}
   .hero img.bg{object-position:32% 50%}
